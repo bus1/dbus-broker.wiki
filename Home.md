@@ -13,7 +13,7 @@ It is possible to use dbus-broker as a drop-in replacement for the reference imp
 * Fedora: [-stable](https://copr.fedorainfracloud.org/coprs/g/bus1/dbus/package/dbus-broker/)
 * Gentoo Linux: [-git](https://packages.gentoo.org/packages/sys-apps/dbus-broker)
 * Gentoo Linux: [-stable](https://packages.gentoo.org/packages/sys-apps/dbus-broker)
-* NixOS: [-stable](https://github.com/NixOS/nixpkgs/tree/master/pkgs/os-specific/linux/dbus-broker)
+* NixOS: [-stable](https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/db/dbus-broker/package.nix)
 * OpenEmbedded: [-git](http://cgit.openembedded.org/meta-openembedded/tree/meta-oe/recipes-core/dbus)
 * OpenSUSE: [-git](https://software.opensuse.org/package/dbus-broker)
 * Ubuntu: [-hirsute](https://packages.ubuntu.com/hirsute/dbus-broker)
